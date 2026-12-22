@@ -12,17 +12,17 @@
       "repo": "vllm-project/vllm-omni",
       "ref": "main",
       "path": "recipes",
-      "sha": "9227dfe1817a2d5697cce694c63f78c0cffa3dcc",
-      "tree_sha": "245c530b085ee3d875830ef6a14485dbb23b58b4",
-      "resolved_at": "2026-12-22T09:55:20.466Z"
+      "sha": "925abfd3437c9ddd07f80ee26f891f091f173a60",
+      "tree_sha": "d3d390801dd75a6f17132e89be53d20f3ddcc6d4",
+      "resolved_at": "2026-12-22T17:26:35.956Z"
     },
     "vllm-ascend": {
       "repo": "vllm-project/vllm-ascend",
       "ref": "main",
       "path": "recipes",
-      "sha": "91decebbd1582c71f189e1a6471ca1e47efc6f38",
-      "tree_sha": "80cf505fb751cb90ae78ee18018116a3be7016e9",
-      "resolved_at": "2026-12-22T09:55:22.027Z"
+      "sha": "bfb72e00ac98fc665cffaf53376b9aca4f40d3c1",
+      "tree_sha": "02b4f6547d0920dc00bd69b313f2b14b366424d1",
+      "resolved_at": "2026-12-22T17:26:37.413Z"
     },
     "vllm-metal": {
       "repo": "vllm-project/vllm-metal",
